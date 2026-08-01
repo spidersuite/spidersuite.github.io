@@ -6,4 +6,4 @@
 :HL["/documentation/exclusion_config.png","image"]
 :HL["/documentation/authentication_config.png","image"]
 :HL["/documentation/proxy_config.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"docs","param":null,"prefetchHints":0,"slots":{"children":{"name":"configurations","param":null,"prefetchHints":0,"slots":{"children":{"name":"crawler","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"nT8WhbTqsWXrocg-hftLx"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"docs","param":null,"prefetchHints":0,"slots":{"children":{"name":"configurations","param":null,"prefetchHints":0,"slots":{"children":{"name":"crawler","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"3rQ0Sv6MViu2yo5pQvk2t"}
