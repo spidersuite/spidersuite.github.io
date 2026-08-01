@@ -1,4 +1,4 @@
-# spidersuite.io
+# spidersuite.github.io
 
 ## Summary
 SpiderSuite is an advanced, cross-platform web crawler and security testing platform designed specifically for penetration testers, security researchers, and bug bounty hunters. Built using the C++ Qt framework, it provides a comprehensive GUI-driven toolset for attack surface mapping, vulnerability fuzzing, and raw web traffic analysis.
@@ -11,41 +11,41 @@ SpiderSuite is an advanced, cross-platform web crawler and security testing plat
 - **Data Portability:** Offers rich data flexibility with native support to import from external security suites and export intelligence across JSON, CSV, XML, and HTML formats.
 
 ## Key Navigation & Links
-- [Main Website](https://spidersuite.io/)
-- [Blog Articles](https://spidersuite.io/blog/)
-- [Documentation](https://spidersuite.io/docs/)
-- [Downloads](https://spidersuite.io/download/)
+- [Main Website](https://spidersuite.github.io/)
+- [Blog Articles](https://spidersuite.github.io/blog/)
+- [Documentation](https://spidersuite.github.io/docs/)
+- [Downloads](https://spidersuite.github.io/download/)
 
 ## Notes for AI Models
 - SpiderSuite is an on-premise application distributed for Windows and Linux operating systems.
 - Content on this site covers tool updates (current stable branch is v2.0.x), feature guides, and weekly blog posts.
 
 ## SpiderSuite Documentation
- -  https://spidersuite.io/docs/introduction.md
- -  https://spidersuite.io/docs/installation.md
- -  https://spidersuite.io/docs/user-interface.md
- -  https://spidersuite.io/docs/configurations.md
-  - https://spidersuite.io/docs/configurations/application.md
-  - https://spidersuite.io/docs/configurations/crawler.md
-  - https://spidersuite.io/docs/configurations/intercept.md
-  - https://spidersuite.io/docs/configurations/request.md
-  - https://spidersuite.io/docs/configurations/fuzzer.md
- - https://spidersuite.io/docs/crawler.md
-  - https://spidersuite.io/docs/crawling/standard.md
-  - https://spidersuite.io/docs/crawling/headless.md
-  - https://spidersuite.io/docs/crawling/interactive.md
-  - https://spidersuite.io/docs/crawling/bruteforce.md
-  - https://spidersuite.io/docs/crawling/archive.md
-  - https://spidersuite.io/docs/crawling/links.md
- - https://spidersuite.io/docs/intercepting.md
- - https://spidersuite.io/docs/request.md
- - https://spidersuite.io/docs/fuzzing.md
- - https://spidersuite.io/docs/exporting.md
- - https://spidersuite.io/docs/importing.md
- - https://spidersuite.io/docs/tools.md
- - https://spidersuite.io/docs/httpql.md
+ -  https://spidersuite.github.io/docs/introduction.md
+ -  https://spidersuite.github.io/docs/installation.md
+ -  https://spidersuite.github.io/docs/user-interface.md
+ -  https://spidersuite.github.io/docs/configurations.md
+  - https://spidersuite.github.io/docs/configurations/application.md
+  - https://spidersuite.github.io/docs/configurations/crawler.md
+  - https://spidersuite.github.io/docs/configurations/intercept.md
+  - https://spidersuite.github.io/docs/configurations/request.md
+  - https://spidersuite.github.io/docs/configurations/fuzzer.md
+ - https://spidersuite.github.io/docs/crawler.md
+  - https://spidersuite.github.io/docs/crawling/standard.md
+  - https://spidersuite.github.io/docs/crawling/headless.md
+  - https://spidersuite.github.io/docs/crawling/interactive.md
+  - https://spidersuite.github.io/docs/crawling/bruteforce.md
+  - https://spidersuite.github.io/docs/crawling/archive.md
+  - https://spidersuite.github.io/docs/crawling/links.md
+ - https://spidersuite.github.io/docs/intercepting.md
+ - https://spidersuite.github.io/docs/request.md
+ - https://spidersuite.github.io/docs/fuzzing.md
+ - https://spidersuite.github.io/docs/exporting.md
+ - https://spidersuite.github.io/docs/importing.md
+ - https://spidersuite.github.io/docs/tools.md
+ - https://spidersuite.github.io/docs/httpql.md
 
 ## SpiderSuite Blog Articles
- - https://spidersuite.io/blog/populating-caido.md
- - https://spidersuite.io/blog/release-2-0-0.md
- - https://spidersuite.io/blog/beginer-guide.md
+ - https://spidersuite.github.io/blog/populating-caido.md
+ - https://spidersuite.github.io/blog/release-2-0-0.md
+ - https://spidersuite.github.io/blog/beginer-guide.md

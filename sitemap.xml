@@ -1,127 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://spidersuite.io/</loc>
+        <loc>https://spidersuite.github.io/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/community/</loc>
+        <loc>https://spidersuite.github.io/community/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/partnerships/</loc>
+        <loc>https://spidersuite.github.io/partnerships/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/privacy/</loc>
+        <loc>https://spidersuite.github.io/privacy/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/download/</loc>
+        <loc>https://spidersuite.github.io/download/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/contact/</loc>
+        <loc>https://spidersuite.github.io/contact/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/blog/</loc>
+        <loc>https://spidersuite.github.io/blog/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/blog/beginner-guide/</loc>
+        <loc>https://spidersuite.github.io/blog/beginner-guide/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/blog/populating-caido/</loc>
+        <loc>https://spidersuite.github.io/blog/populating-caido/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/blog/release-2-0-0/</loc>
+        <loc>https://spidersuite.github.io/blog/release-2-0-0/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/</loc>
+        <loc>https://spidersuite.github.io/docs/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/tools/</loc>
+        <loc>https://spidersuite.github.io/docs/tools/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/introduction/</loc>
+        <loc>https://spidersuite.github.io/docs/introduction/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/installation/</loc>
+        <loc>https://spidersuite.github.io/docs/installation/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/user-interface/</loc>
+        <loc>https://spidersuite.github.io/docs/user-interface/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/configurations/crawler/</loc>
+        <loc>https://spidersuite.github.io/docs/configurations/crawler/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/configurations/intercept/</loc>
+        <loc>https://spidersuite.github.io/docs/configurations/intercept/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/configurations/request/</loc>
+        <loc>https://spidersuite.github.io/docs/configurations/request/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/configurations/fuzzer/</loc>
+        <loc>https://spidersuite.github.io/docs/configurations/fuzzer/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/crawling/headless/</loc>
+        <loc>https://spidersuite.github.io/docs/crawling/headless/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/crawling/interactive/</loc>
+        <loc>https://spidersuite.github.io/docs/crawling/interactive/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/crawling/bruteforce/</loc>
+        <loc>https://spidersuite.github.io/docs/crawling/bruteforce/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/crawling/archive/</loc>
+        <loc>https://spidersuite.github.io/docs/crawling/archive/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/crawling/links/</loc>
+        <loc>https://spidersuite.github.io/docs/crawling/links/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/intercepting/</loc>
+        <loc>https://spidersuite.github.io/docs/intercepting/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/requesting/</loc>
+        <loc>https://spidersuite.github.io/docs/requesting/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/fuzzing/</loc>
+        <loc>https://spidersuite.github.io/docs/fuzzing/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/exporting/</loc>
+        <loc>https://spidersuite.github.io/docs/exporting/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/importing/</loc>
+        <loc>https://spidersuite.github.io/docs/importing/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/tools/</loc>
+        <loc>https://spidersuite.github.io/docs/tools/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
     <url>
-        <loc>https://spidersuite.io/docs/httpql/</loc>
+        <loc>https://spidersuite.github.io/docs/httpql/</loc>
         <lastmod>2026-06-23</lastmod>
     </url>
 </urlset>
