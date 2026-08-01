@@ -1,0 +1,8 @@
+# Target: All search engine crawlers
+User-agent: *
+
+# Allow crawling of all public content
+Allow: /
+
+# sitemap file
+Sitemap: https://spidersuite.io/sitemap.xml

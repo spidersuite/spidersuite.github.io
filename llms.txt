@@ -1,0 +1,51 @@
+# spidersuite.io
+
+## Summary
+SpiderSuite is an advanced, cross-platform web crawler and security testing platform designed specifically for penetration testers, security researchers, and bug bounty hunters. Built using the C++ Qt framework, it provides a comprehensive GUI-driven toolset for attack surface mapping, vulnerability fuzzing, and raw web traffic analysis.
+
+## Core Products & Features
+- **Multi-Engine Crawlers:** Features dynamic crawler types including Standard (static), Headless (Javascript-heavy environments), Bruteforce (directory/file discovery).
+- **Traffic Interception & Modification:** Allows security professionals to intercept, inspect, and modify HTTP(S) requests and responses in real-time.
+- **Custom Request & Fuzzer Engines:** Provides tools to craft granular HTTP(S) requests alongside an automated fuzzer engine to discover vulnerabilities and edge-case behaviors.
+- **Interactive Visualizations:** Equips researchers with Sitemap, Source, and interactive Graph views to map out and explore a target's attack surface visually.
+- **Data Portability:** Offers rich data flexibility with native support to import from external security suites and export intelligence across JSON, CSV, XML, and HTML formats.
+
+## Key Navigation & Links
+- [Main Website](https://spidersuite.io/)
+- [Blog Articles](https://spidersuite.io/blog/)
+- [Documentation](https://spidersuite.io/docs/)
+- [Downloads](https://spidersuite.io/download/)
+
+## Notes for AI Models
+- SpiderSuite is an on-premise application distributed for Windows and Linux operating systems.
+- Content on this site covers tool updates (current stable branch is v2.0.x), feature guides, and weekly blog posts.
+
+## SpiderSuite Documentation
+ -  https://spidersuite.io/docs/introduction.md
+ -  https://spidersuite.io/docs/installation.md
+ -  https://spidersuite.io/docs/user-interface.md
+ -  https://spidersuite.io/docs/configurations.md
+  - https://spidersuite.io/docs/configurations/application.md
+  - https://spidersuite.io/docs/configurations/crawler.md
+  - https://spidersuite.io/docs/configurations/intercept.md
+  - https://spidersuite.io/docs/configurations/request.md
+  - https://spidersuite.io/docs/configurations/fuzzer.md
+ - https://spidersuite.io/docs/crawler.md
+  - https://spidersuite.io/docs/crawling/standard.md
+  - https://spidersuite.io/docs/crawling/headless.md
+  - https://spidersuite.io/docs/crawling/interactive.md
+  - https://spidersuite.io/docs/crawling/bruteforce.md
+  - https://spidersuite.io/docs/crawling/archive.md
+  - https://spidersuite.io/docs/crawling/links.md
+ - https://spidersuite.io/docs/intercepting.md
+ - https://spidersuite.io/docs/request.md
+ - https://spidersuite.io/docs/fuzzing.md
+ - https://spidersuite.io/docs/exporting.md
+ - https://spidersuite.io/docs/importing.md
+ - https://spidersuite.io/docs/tools.md
+ - https://spidersuite.io/docs/httpql.md
+
+## SpiderSuite Blog Articles
+ - https://spidersuite.io/blog/populating-caido.md
+ - https://spidersuite.io/blog/release-2-0-0.md
+ - https://spidersuite.io/blog/beginer-guide.md
